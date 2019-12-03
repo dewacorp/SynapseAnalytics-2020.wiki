@@ -10,6 +10,8 @@ Azure Synapse Analytics (Microsoft Mechanics) - Next-gen Azure SQL Data Warehous
 
 Azure Sales Specialist Contact (pricing, best practices, and implementing a proof of concept): https://info.microsoft.com/ww-landing-contact-me-azure-analytics.html
 
+Website - SQL Player - https://sqlplayer.net/
+
 ## Product Availability
 
 Azure Product Availability by Region - https://azure.microsoft.com/en-us/global-infrastructure/services/?products=synapse-analytics&regions=australia-central,australia-central-2,australia-east,australia-southeast
