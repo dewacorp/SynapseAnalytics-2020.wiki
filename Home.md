@@ -9,3 +9,7 @@ Azure Synapse Analytics (Microsoft Mechanics) - Next-gen Azure SQL Data Warehous
 > Adhoc query (SQL On-demand) exploration
 
 Azure Sales Specialist Contact (pricing, best practices, and implementing a proof of concept): https://info.microsoft.com/ww-landing-contact-me-azure-analytics.html
+
+Azure Product Availability by Region - https://azure.microsoft.com/en-us/global-infrastructure/services/?products=synapse-analytics&regions=australia-central,australia-central-2,australia-east,australia-southeast
+
+> Australia (Central, Central 2, East, South East) is _**availale**_
