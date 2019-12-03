@@ -12,4 +12,4 @@ Azure Sales Specialist Contact (pricing, best practices, and implementing a proo
 
 Azure Product Availability by Region - https://azure.microsoft.com/en-us/global-infrastructure/services/?products=synapse-analytics&regions=australia-central,australia-central-2,australia-east,australia-southeast
 
-> Australia (Central, Central 2, East, South East) is _**availale**_
+> Australia (Central, Central 2, East, South East) is _**available**_
