@@ -8,11 +8,9 @@ NEW! Introducing Azure Synapse Analytics: the Next Evolution of SQL Data Warehou
 
 Azure Synapse Analytics (Microsoft Mechanics) - Next-gen Azure SQL Data Warehouse - https://www.youtube.com/watch?v=tMYOi5E14eU
 
-Modern Data Warehousing: The New Approach to Azure BI with Simon Whiteley - https://www.youtube.com/watch?v=lcFDrIbTyxE
-
-
-
 > Adhoc query (SQL On-demand) exploration
+
+Modern Data Warehousing: The New Approach to Azure BI with Simon Whiteley - https://www.youtube.com/watch?v=lcFDrIbTyxE
 
 Azure Sales Specialist Contact (pricing, best practices, and implementing a proof of concept): https://info.microsoft.com/ww-landing-contact-me-azure-analytics.html
 
