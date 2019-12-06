@@ -10,7 +10,7 @@ Azure Synapse Analytics (Microsoft Mechanics) - Next-gen Azure SQL Data Warehous
 
 > Adhoc query (SQL On-demand) exploration
 
-Modern Data Warehousing: The New Approach to Azure BI with Simon Whiteley - https://www.youtube.com/watch?v=lcFDrIbTyxE
+Modern Data Warehousing: The New Approach to Azure BI with Simon Whiteley (2017) - https://www.youtube.com/watch?v=lcFDrIbTyxE
 
 > Lambda Architecture, Polybase ?, SMP (Symetric Multi-Processing) VS MPP (Massively Parallel Processing), Azure Data Factory (like SSIS)
 
