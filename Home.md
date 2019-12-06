@@ -12,7 +12,7 @@ Azure Synapse Analytics (Microsoft Mechanics) - Next-gen Azure SQL Data Warehous
 
 Modern Data Warehousing: The New Approach to Azure BI with Simon Whiteley - https://www.youtube.com/watch?v=lcFDrIbTyxE
 
-> Lambda Architecture, Polybase ?, SMP (Symetric Multi-Processing) VS MMP
+> Lambda Architecture, Polybase ?, SMP (Symetric Multi-Processing) VS MPP (Massively Parallel Processing)
 
 Azure Sales Specialist Contact (pricing, best practices, and implementing a proof of concept): https://info.microsoft.com/ww-landing-contact-me-azure-analytics.html
 
