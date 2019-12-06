@@ -10,6 +10,8 @@ Modern Data Warehousing: The New Approach to Azure BI with Simon Whiteley (2017)
 
 ![](https://github.com/dewacorp/SynapseAnalytics-2020/blob/master/slide_1.PNG)
 
+**Current approach**
+
 Azure Synapse Analytics website - https://azure.microsoft.com/en-us/services/synapse-analytics/
 
 NEW! Introducing Azure Synapse Analytics: the Next Evolution of SQL Data Warehouse for Every Data Professional - https://azure.microsoft.com/en-au/resources/videos/ignite-2019-new-introducing-azure-synapse-analytics-the-next-evolution-of-sql-data-warehouse-for-every-data-professional/
