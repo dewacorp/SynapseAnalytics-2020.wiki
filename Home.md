@@ -2,7 +2,7 @@
 
 **Resources:**
 
-**2017 approach:**
+**Pre-2019 approach:**
 
 Modern Data Warehousing: The New Approach to Azure BI with Simon Whiteley (2017) - https://www.youtube.com/watch?v=lcFDrIbTyxE
 
@@ -10,7 +10,7 @@ Modern Data Warehousing: The New Approach to Azure BI with Simon Whiteley (2017)
 
 ![](https://github.com/dewacorp/SynapseAnalytics-2020/blob/master/slide_1.PNG)
 
-**Current approach**
+**Post-2019 approach**
 
 Azure Synapse Analytics website - https://azure.microsoft.com/en-us/services/synapse-analytics/
 
